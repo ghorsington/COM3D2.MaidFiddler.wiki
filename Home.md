@@ -4,7 +4,7 @@ Here you can find information on how to install and configure Maid Fiddler!
 
 Here are some useful links:
 
-* [Installation guide]()
+* [Installation guide](./Installation)
 * [Configuration guide]()
 * [How to install translations]()
 
