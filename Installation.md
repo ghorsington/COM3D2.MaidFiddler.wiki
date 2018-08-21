@@ -18,5 +18,5 @@ Because of that official versions of MaidFiddler for COM are distributed as auto
 
 1. Open Maid Fiddler GUI
 2. Open COM3D2 (if it's not open yet)
-3. Wait until the main menu is loaded (or you have loaded a save)
-4. Press *Connect*
+3. Wait until the GUI connect to the game
+4. Go nuts
