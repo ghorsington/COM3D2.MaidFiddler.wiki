@@ -9,4 +9,4 @@ Here are some useful links:
 * [How to install translations](./Installing-translations)
 
 For developers:
-* [How to make translations]()
+* [How to make translations](./Creating-translations)
