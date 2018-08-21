@@ -48,6 +48,7 @@ For example, setting the titles to the following value:
 ```
 
 will cause the GUI to show it as follows: 
+
 ![The title in the window top shows `P H O T O  M O D E`](https://github.com/denikson/COM3D2.MaidFiddler/raw/master/wiki/window_top.png)
 
 You can add multiple titles, like:
