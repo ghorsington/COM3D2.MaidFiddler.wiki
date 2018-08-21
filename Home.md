@@ -6,7 +6,7 @@ Here are some useful links:
 
 * [Installation guide](./Installation)
 * [Configuration guide](./Configuration)
-* [How to install translations]()
+* [How to install translations](./Installing-translations)
 
 For developers:
 * [How to make translations]()
