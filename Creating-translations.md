@@ -30,7 +30,7 @@ An example of the section looks like this:
 }
 ```
 
-* `language` is the display name that will be shown in Maid Fiddler GUI
+* `language` is the display name that will be shown in Maid Fiddler GUI. **Required** in order to be shown in GUI.
 * `version` is the version of the translations. Currently not used in GUI, but may be used in future.
 * `authors` is an *array* of authors of the translation file. You can add more authors by separating them with a comma:
     
@@ -64,4 +64,9 @@ In that case Maid Fiddler will choose a random title every time the GUI is resta
 The last section contains translations for all GUI elements.  
 It is highly suggested to copy the section from the [English translation](https://raw.githubusercontent.com/denikson/COM3D2.MaidFiddler/master/GUI/translations/english.json) and edit it.
 
+## Validating JSON
+
+*It is important that the JSON file is valid!* If it is not, Maid Fiddler will not display it as a selectable language.
+
+Use a [JSON validator](https://jsonlint.com/) to check that a JSON file is of valid form.
 
